@@ -1,1 +1,0 @@
-Es una interfaz sencilla la cual se encargara de registrar usuarios y mostrar la ip que debe insertar el cliente para poder conectarse a este.
